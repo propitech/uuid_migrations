@@ -1,7 +1,7 @@
 PATH
   remote: .
   specs:
-    uuid_migrations (0.2.2)
+    uuid_migrations (0.2.3)
       activerecord (>= 7.0)
 
 GEM
@@ -127,4 +127,4 @@ DEPENDENCIES
   uuid_migrations!
 
 BUNDLED WITH
-   4.0.20
+  4.0.20

@@ -49,10 +49,10 @@ RSpec.describe UuidMigrations do
         }
       }
     end
-    let(:connection) {
+    let(:connection) do
       ActiveRecord::Base.establish_connection(:test)
       ActiveRecord::Base.connection
-    }
+    end
 
     before do
       ActiveRecord::Base.configurations = config
